@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Arts Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand">
+      <p class="eyebrow">GE ELEC 3</p>
+      <h1>Visual Arts Portfolio</h1>
+    </div>
+    <nav class="site-nav" aria-label="Portfolio sections">
+      <a href="#cover">Cover</a>
+      <a href="#contents">Contents</a>
+      <a href="#statement">Statement</a>
+      <a href="#modules">Modules</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="cover" class="hero-slide slide-frame">
+      <div class="hero-copy">
+        <p class="eyebrow light-eyebrow">Final Output Submission</p>
+        <p class="slide-index">01</p>
+        <h2 id="student-name">Your Full Name</h2>
+        <p id="hero-course" class="hero-course">BSIT - Section ____</p>
+        <p id="hero-intro" class="hero-intro"></p>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-grid" id="hero-grid"></div>
+      </div>
+    </section>
+
+    <section id="contents" class="toc-slide slide-frame">
+      <div class="toc-meta">
+        <p class="slide-index">02</p>
+        <p class="eyebrow light-eyebrow">Table of Contents</p>
+        <h2>Portfolio Guide</h2>
+      </div>
+      <div class="toc-grid" id="toc-grid"></div>
+    </section>
+
+    <section id="statement" class="statement-slide slide-frame">
+      <div class="statement-meta">
+        <p class="slide-index">03</p>
+        <p class="eyebrow light-eyebrow">Artist Statement</p>
+        <h2>Reflection and Growth</h2>
+      </div>
+      <div class="statement-body">
+        <p id="artist-statement"></p>
+      </div>
+    </section>
+
+    <div id="modules" class="module-deck"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
